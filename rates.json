@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-01T02:55:48.202Z",
+  "updatedAt": "2026-12-01T20:38:21.985Z",
   "platforms": {
     "lemfi": {
       "ok": true,
-      "rate": 1855,
+      "rate": 1861,
       "fee": 0,
-      "fetchedAt": "2026-12-01T02:55:48.202Z"
+      "fetchedAt": "2026-12-01T20:38:21.985Z"
     },
     "oapay": {
       "ok": true,
-      "rate": 1860,
+      "rate": 1865,
       "fee": 0,
-      "fetchedAt": "2026-12-01T02:55:48.202Z"
+      "fetchedAt": "2026-12-01T20:38:21.985Z"
     },
     "pesa": {
       "ok": true,
       "rate": 1873,
       "fee": 0,
-      "fetchedAt": "2026-12-01T02:55:48.202Z"
+      "fetchedAt": "2026-12-01T20:38:21.985Z"
     },
     "monieworld": {
       "ok": false,
@@ -28,9 +28,9 @@
     },
     "flutterwave": {
       "ok": true,
-      "rate": 1863.938787,
+      "rate": 1855.956977,
       "fee": 0,
-      "fetchedAt": "2026-12-01T02:55:48.202Z"
+      "fetchedAt": "2026-12-01T20:38:21.985Z"
     }
   }
 }
