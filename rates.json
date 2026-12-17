@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-17T00:45:51.180Z",
+  "updatedAt": "2026-12-17T06:55:03.673Z",
   "platforms": {
     "lemfi": {
       "ok": true,
       "rate": 1900,
       "fee": 0,
-      "fetchedAt": "2026-12-17T00:45:51.180Z"
+      "fetchedAt": "2026-12-17T06:55:03.673Z"
     },
     "oapay": {
       "ok": true,
       "rate": 1910,
       "fee": 0,
-      "fetchedAt": "2026-12-17T00:45:51.180Z"
+      "fetchedAt": "2026-12-17T06:55:03.673Z"
     },
     "pesa": {
       "ok": false,
@@ -31,7 +31,7 @@
       "ok": true,
       "rate": 1892.671643,
       "fee": 0,
-      "fetchedAt": "2026-12-17T00:45:51.180Z"
+      "fetchedAt": "2026-12-17T06:55:03.673Z"
     }
   }
 }
