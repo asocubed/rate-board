@@ -1,18 +1,17 @@
 {
-  "updatedAt": "2026-12-20T05:56:04.305Z",
+  "updatedAt": "2026-12-20T11:46:33.854Z",
   "platforms": {
     "lemfi": {
-      "ok": false,
-      "error": "Could not find a £ to ₦ rate on the page",
-      "rate": 1901,
+      "ok": true,
+      "rate": 1902.1,
       "fee": 0,
-      "fetchedAt": "2026-12-20T00:32:00.170Z"
+      "fetchedAt": "2026-12-20T11:46:33.854Z"
     },
     "oapay": {
       "ok": true,
       "rate": 1905,
       "fee": 0,
-      "fetchedAt": "2026-12-20T05:56:04.305Z"
+      "fetchedAt": "2026-12-20T11:46:33.854Z"
     },
     "pesa": {
       "ok": false,
@@ -32,7 +31,7 @@
       "ok": true,
       "rate": 1905.022586,
       "fee": 0,
-      "fetchedAt": "2026-12-20T05:56:04.305Z"
+      "fetchedAt": "2026-12-20T11:46:33.854Z"
     }
   }
 }
